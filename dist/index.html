@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>春秋左传 · 人物关系总览</title>
+<link rel="stylesheet" href="overview.css">
+<link rel="stylesheet" href="site.css">
+<body>
+<header class="mast"><div class="wrap"><div class="brand"><span class="seal" aria-hidden="true">左</span>春秋左传</div><nav class="site-nav" aria-label="页面"><a href="people.html">查人物</a><span aria-current="page">关系总览</span><a class="site-download" href="downloads/zuozhuan-atlas.zip" download>下载离线版</a></nav></div></header>
+<main class="wrap">
+<div class="hero"><div><h1>人物关系总览</h1><p>点人物展开全部连线，再点一次收起。可同时展开多人比较。</p></div><div id="metrics" class="metrics" aria-live="polite"></div></div>
+<nav class="eras" id="eras" aria-label="选择时段"></nav>
+<div class="layout">
+<section class="card" aria-label="人物关系网络">
+  <div class="toolbar"><div class="modes" id="modes" aria-label="选择连线类型"></div><div class="searchbox"><input type="search" id="find" placeholder="在当前图中找人" aria-label="在当前图中按姓名或别名找人" aria-controls="matches" autocomplete="off"><div class="matches" id="matches" hidden></div></div></div>
+  <div class="stage" id="stage"><canvas id="chart" role="img" aria-label="人物关系网络。也可以通过搜索和连接人数榜展开任何人物。"></canvas><div class="map-controls" aria-label="图表缩放"><button class="btn" data-zoom="-" aria-label="缩小">−</button><button class="btn" data-zoom="+" aria-label="放大">＋</button><button class="btn" data-zoom="reset">全图</button></div><div class="tip" id="tip" hidden></div></div>
+  <div class="chart-foot"><div class="legend"><span><i></i>有出处的关系</span><span><i class="dotted"></i>原文同段</span><span><i class="dot"></i>暂无连线</span></div><span class="minor" id="status" aria-live="polite"></span></div>
+  <noscript><p class="pad">请用启用 JavaScript 的浏览器打开此文件。</p></noscript>
+</section>
+<aside class="stack" aria-label="连接人数及人物关系明细">
+  <section class="card pad" id="ranking" aria-label="连接人数排行"></section>
+  <section class="card pad" id="person" aria-live="polite" hidden></section>
+</aside>
+</div>
+<footer class="foot"><p>点越大，连接的人越多。收起时只画主要连线，展开后可查看该人物在当前筛选下的全部连线。</p><details><summary>时段及连线的计算方式</summary><p>文本、人物索引及关系条目分别署名。<a href="people.html#sources">查看资料与许可</a></p><p>资料沿用查人物页。每个时段收录这些年次中有见载的索引条目，以及该时段明确关系的两端。文本里的追叙也计入。暂缺年次的明确关系只计入全书图。</p><p>连接人数按不同相邻条目计数。同一对人物的若干条出处合为一条线。原文同段包含对话、追述和转引，只表示同一段提到两人。生僻名号与国别含待考条目。</p></details></footer>
+</main>
+
+<script defer src="atlas-data.js"></script>
+<script defer src="overview.js"></script>
+</body>
+</html>

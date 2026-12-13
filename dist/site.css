@@ -1,0 +1,58 @@
+.site-nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: .35rem .9rem;
+  padding-block: .3rem;
+}
+
+.mast .site-nav a {
+  color: #fff9e8;
+  font-size: .875rem;
+}
+
+.mast .site-nav [aria-current] {
+  color: #edd9bc;
+  font-size: .875rem;
+}
+
+.site-download {
+  border: 1px solid #a3b7a5;
+  border-radius: 5px;
+  padding: .2rem .5rem;
+  text-decoration: none;
+}
+
+.site-download:hover {
+  background: #fff9e8;
+  color: #24483b !important;
+}
+
+.atlas-offline .site-download {
+  display: none;
+}
+
+@media (max-width: 620px) {
+  .mast .wrap {
+    flex-wrap: wrap;
+    align-content: center;
+    gap: .25rem .7rem;
+    padding-block: .45rem;
+  }
+
+  .site-nav {
+    gap: .3rem .55rem;
+    justify-content: flex-start;
+  }
+
+  .mast .site-nav a,
+  .mast .site-nav [aria-current],
+  .mast .site-nav .action {
+    font-size: .8125rem;
+  }
+
+  .mast .site-nav .action {
+    padding: .2rem .4rem;
+  }
+}

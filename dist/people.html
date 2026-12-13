@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>春秋左传 · 人物关系图</title>
+<link rel="stylesheet" href="people.css">
+<link rel="stylesheet" href="site.css">
+<body>
+<header class="mast"><div class="wrap"><div class="brand"><span class="seal" aria-hidden="true">左</span>春秋左传</div><nav class="site-nav" aria-label="页面"><a href="index.html">关系总览</a><span aria-current="page">查人物</span><a class="site-download" href="downloads/zuozhuan-atlas.zip" download>下载离线版</a><button id="about" class="action">资料与说明</button></nav></div></header>
+<main class="wrap">
+<div class="hero"><div><h1>人物关系图</h1><p>查人名，认年代，沿着关系回到原文。</p></div><div class="stats" id="stats" aria-label="索引规模"></div></div>
+<noscript><p class="browser-note">请在启用 JavaScript 的浏览器中打开这个文件。</p></noscript>
+<div class="structure">
+<aside class="card index" aria-labelledby="index-title"><div class="pad"><h2 id="index-title">查人物</h2><div class="search-wrap"><input id="search" type="search" aria-label="搜索人名或别名" placeholder="人名或别名" autocomplete="off"></div><div class="filters"><select id="state" aria-label="按国别过滤"><option value="">全部国别</option></select><select id="reign" aria-label="按鲁公纪年过滤"><option value="">全部纪年</option></select></div><div class="examples" id="examples" aria-label="人名搜索示例"></div></div><p class="result-count sub" id="count" aria-live="polite"></p><div class="results" id="results"></div></aside>
+<section class="card chart" aria-label="人物及其关联" id="chart"><nav class="tabs" aria-label="图谱视图"><button class="tab" data-tab="graph" aria-pressed="true">关系图</button><button class="tab" data-tab="time" aria-pressed="false">全书时间轴</button><button class="tab" data-tab="countries" aria-pressed="false">按国别浏览</button></nav><div id="view"></div></section>
+<aside class="card detail" id="detail" aria-label="当前人物资料"></aside>
+</div>
+<footer class="foot" id="footer"></footer>
+</main>
+<dialog class="sources" id="sources"><div class="sectionhead"><h2>资料与说明</h2><form method="dialog"><button class="action">关闭</button></form></div><div id="source-content"></div></dialog>
+
+<script defer src="atlas-data.js"></script>
+<script defer src="people.js"></script>
+</body>
+</html>
